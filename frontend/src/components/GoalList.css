@@ -1,0 +1,9 @@
+.click-hint {
+  font-size: 0.75rem;
+  color: #999;
+  font-weight: normal;
+}
+
+.goal-item:hover .click-hint {
+  color: #667eea;
+}
